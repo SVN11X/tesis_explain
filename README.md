@@ -1,83 +1,69 @@
+[Read this page in English](README.en.md)
+
 # Robot explorador
 
-## Qué es
+Una guía abierta para entender una tesis sobre un robot que recorre solo un lugar y dibuja su plano.
 
-Guía abierta sobre el trabajo de titulación **"Navegación y exploración autónoma de interiores utilizando un robot móvil de tracción diferencial"**, de Sebastián Valderas Neculqueo, con el profesor guía Patricio Galarce Acevedo. Ingeniería Civil Electrónica, Universidad Tecnológica Metropolitana (UTEM), 2026. Explica la tesis por capítulos, con interactivos, figuras y respaldos que se leen sin JavaScript.
+**[Abrir la guía](https://svn11x.github.io/tesis_explain/)**
 
-- Sitio: https://svn11x.github.io/tesis_explain/
-- PDF de la tesis: https://github.com/SVN11X/tesis_explain/releases/tag/tesis-final
+![La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis en proceso de defensa y el robot en tres dimensiones.](docs/images/capture-home.es.svg)
 
-## Para quién
+## La idea en un minuto
 
-Para el comité evaluador, las personas que quieran entender el trabajo sin leer las 152 páginas del documento, y quien desee reutilizar los interactivos o los datos con la licencia indicada abajo.
+Quieres saber cómo un robot se orienta en un lugar que no conoce. La tesis lo explica, pero leer un documento largo cuesta.
 
-## Estado
+![Lees un tema corto, lo pruebas moviendo los controles y respondes preguntas difíciles.](docs/images/learn.es.svg)
 
-**En proceso de defensa. La tesis aún no está aprobada.** La guía sigue la versión de octubre de 2026 del documento. Las cifras pueden cambiar tras la defensa, sin que esta plataforma decida conclusiones académicas. El estado se guarda en `public/datos/academico.json`.
+1. **📖 Lee.** Cada tema parte con un resumen. El detalle se abre si lo pides.
+2. **🕹️ Prueba.** Mueve los controles y mira qué cambia.
+3. **❓ Practica.** Responde las preguntas difíciles sobre el trabajo.
 
-Las cifras y figuras del robot salen de la tesis y se citan con su sección, tabla o figura. Los interactivos llevan la etiqueta **Datos de la tesis** cuando muestran mediciones, e **Interactivo** o **Ilustrativo** cuando usan datos de ejemplo.
+La tesis está **en proceso de defensa y aún no está aprobada**. Las cifras pueden cambiar.
 
-## Accesibilidad
+## Palabras que vas a encontrar
 
-Se comprueban los temas claro y oscuro, el movimiento reducido, la navegación por teclado y los respaldos sin JavaScript. Las verificaciones automáticas y la revisión visual no son una certificación completa de WCAG 2.2 AA ni sustituyen pruebas con lectores de pantalla. El detalle está en la [guía de edición](docs/guia-de-edicion.md).
+| Palabra | Qué significa |
+| --- | --- |
+| Tesis | El trabajo escrito con que se termina una carrera universitaria. |
+| Interactivo | Un dibujo que responde cuando lo tocas o mueves. |
+| Navegador | El programa con que abres páginas web. |
+| Terminal | La ventana donde se dan órdenes con texto. |
 
-## Uso y desarrollo
+## Inicio rápido
 
-Requiere Node.js 24 y Python 3.11.
+Para leer la guía basta con [abrirla](https://svn11x.github.io/tesis_explain/). Para cambiarla en tu computador necesitas [Git](https://git-scm.com/downloads), [Node.js](https://nodejs.org/) 24 y [Python](https://www.python.org/downloads/) 3.11. Escribe esto en una terminal:
 
 ```bash
+git clone https://github.com/SVN11X/tesis_explain
+cd tesis_explain
 npm ci
 npm run dev
 ```
 
-Abre `http://localhost:4321/tesis_explain/`.
+Después abre `http://localhost:4321/tesis_explain/` en el navegador.
 
-Los tres archivos de voz de más de 5 MB no están en git: la publicación los descarga y verifica sus huellas. Para probar el dictado en local, obtenlos con `python scripts/descargar_voz.py`.
+## Un paso más: qué pasa por dentro
 
-Para compilar y probar:
+![Las páginas y los datos se arman, GitHub los publica y tu navegador los muestra.](docs/images/how-it-works.es.svg)
 
-```bash
-python -m pip install -r scripts/requisitos.txt
-npm run build
-python scripts/verificar_sitio.py
-npm test
-```
+Un programa arma las páginas con sus datos y GitHub publica el resultado. Casi todo se ejecuta en tu navegador. La excepción es la corrección con inteligencia artificial de la práctica oral, que usa un servicio aparte.
 
-- `npm run build` compila con Astro a `dist/` y después ejecuta `scripts/indice.py`, que genera el índice del buscador.
-- Las pruebas de navegador (`python tests/navegador*.py`) necesitan `playwright` y compilar antes, porque sirven `dist/`.
-- Las herramientas manuales, como `scripts/modelo_robot.py`, usan `scripts/requisitos-opcionales.txt`.
-- La lista completa de comprobaciones y pruebas está en la [guía de edición](docs/guia-de-edicion.md).
-- `npm run check` revisa los tipos de Svelte y `npm run test:lidar` prueba solo el LiDAR.
-- Cada commit en `main` publica `dist/` con `.github/workflows/pages.yml`.
+Las cifras del robot salen de la tesis. Cada interactivo dice si muestra datos medidos o datos de ejemplo.
 
-## Estructura
+## Para profundizar
 
-```
-├── public/      páginas de la guía, css/, js/, img/, fuentes/, datos/, descargas/, modelos/, voz/
-├── src/         portada y laboratorios (Astro, Svelte, TypeScript, Three.js)
-├── scripts/     generadores, comprobaciones y herramientas
-├── tests/       pruebas de Node y de navegador
-├── servicio/    servicio auxiliar del sitio
-├── docs/        documentación, decisiones e historial
-└── dist/        salida compilada, no se versiona
-```
+| Si quieres | Lee |
+| --- | --- |
+| Leer el documento completo | [PDF de la tesis](https://github.com/SVN11X/doc_tesis/blob/main/docs/submitted/thesis-corrected-v2.pdf) |
+| Citar el trabajo, compilar y probar | [Referencia, en inglés](docs/reference.md) |
+| Editar la guía | [Guía de edición](docs/guia-de-edicion.md) |
+| Entender las partes del sitio | [Cómo funciona, en inglés](docs/how-it-works.md) |
+| Ver para qué existe | [Objetivos, en inglés](docs/goals.md) |
 
-## Documentación
+## Contribuir
 
-- [Guía de edición](docs/guia-de-edicion.md): diseño, explicaciones por capítulo, cómo editar, pruebas y laboratorio.
-- [Cómo funciona](docs/how-it-works.md) y [objetivos](docs/goals.md).
-- [Decisiones](docs/decisiones.md) y [informe académico](docs/informe-academico.md).
-- [Informe técnico](docs/informe-tecnico.md), con los anteriores y las auditorías en [docs/historial/](docs/historial/).
-- [Experiencia y rendimiento de la versión anterior](docs/historial/experiencia-version-anterior.md).
+Informa errores o ideas con los formularios de GitHub. Las reglas para personas e IA están en [AGENTS.md](AGENTS.md).
 
-## Cómo citar
+## Licencia
 
-Valderas Neculqueo, S. (2026). *Navegación y exploración autónoma de interiores utilizando un robot móvil de tracción diferencial* [Trabajo de titulación en proceso de defensa, versión de octubre de 2026]. Universidad Tecnológica Metropolitana.
-
-El formato BibTeX está en `recursos.html#citar`.
-
-## Licencias
-
-El código del sitio (`js/`, `css/`, `scripts/` y la estructura de las páginas HTML) usa la licencia MIT del archivo [LICENSE](LICENSE). Los textos, diagramas, fotos, figuras propias y las tablas de `datos/ensayos/` y `datos/analisis/` usan CC BY 4.0, como detalla [LICENSE-contenido.md](LICENSE-contenido.md). Las imágenes de productos de terceros quedan fuera de esa licencia, las tipografías de `fuentes/` se rigen por la licencia OFL y los íconos de Phosphor por la licencia MIT de [LICENSE-iconos.txt](LICENSE-iconos.txt). `modelos/robot.glb` incluye modelos de componentes comerciales, publicados con permiso de sus licencias. Titular: Sebastián Valderas Neculqueo, 2026.
-
-Los créditos de imágenes están en `recursos.html#creditos`.
+Autor: Sebastián Valderas Neculqueo, Universidad Tecnológica Metropolitana. El código usa la licencia [MIT](LICENSE). Los textos y figuras propias usan [CC BY 4.0](LICENSE-contenido.md), que permite reutilizarlos citando al autor. Los [iconos](LICENSE-iconos.txt), las tipografías y las imágenes de terceros tienen sus propias condiciones.
