@@ -1,5 +1,7 @@
 # Informe académico y pendientes
 
+> La tesis fue defendida y aprobada el 25 de noviembre de 2026. Lo que sigue es la auditoría anterior a la defensa, tal como se escribió.
+
 La tesis está **en proceso de defensa**. No se presenta como aprobada ni se publica el documento inédito. Base del sitio: `166d70e3f4d2b8e61daea9b1999fad859c28169b`. Esta auditoría se basa en la guía y sus tablas públicas. No se dispuso de la versión completa de la tesis para contrastar sus citas.
 
 ## Material conservado

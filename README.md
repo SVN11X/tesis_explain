@@ -6,7 +6,7 @@ Una guía abierta para entender una tesis sobre un robot que recorre solo un lug
 
 **[Abrir la guía](https://svn11x.github.io/tesis_explain/)**
 
-![La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis en proceso de defensa y el robot en tres dimensiones.](docs/images/capture-home.es.svg)
+![La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis defendida y aprobada y el robot en tres dimensiones.](docs/images/capture-home.es.svg)
 
 ## La idea en un minuto
 
@@ -18,7 +18,7 @@ Quieres saber cómo un robot se orienta en un lugar que no conoce. La tesis lo e
 2. **🕹️ Prueba.** Mueve los controles y mira qué cambia.
 3. **❓ Practica.** Responde las preguntas difíciles sobre el trabajo.
 
-La tesis fue **defendida y aprobada el 25 de noviembre de 2026**. El sitio todavía muestra el aviso anterior, "en proceso de defensa".
+La tesis fue **defendida y aprobada el 25 de noviembre de 2026**.
 
 ## Palabras que vas a encontrar
 

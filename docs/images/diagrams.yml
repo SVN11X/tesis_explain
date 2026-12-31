@@ -5,11 +5,11 @@ diagrams:
   capture-home:
     format: capture
     file: home
-    date: 2026-12-30
+    date: 2026-12-31
     title: {es: "¿Cómo se ve la guía?", en: "What does the guide look like?"}
     alt:
-      es: "La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis en proceso de defensa y el robot en tres dimensiones."
-      en: "The front page of the guide, in Spanish, with its title, the notice that the thesis is still in its defense process and the robot in three dimensions."
+      es: "La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis defendida y aprobada y el robot en tres dimensiones."
+      en: "The front page of the guide, in Spanish, with its title, the notice that the thesis was defended and approved and the robot in three dimensions."
 
   learn:
     format: steps
