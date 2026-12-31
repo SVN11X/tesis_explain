@@ -18,7 +18,7 @@ You want to know how a robot finds its way in a place it does not know. The thes
 2. **🕹️ Try.** Move the controls and see what changes.
 3. **❓ Practice.** Answer the hard questions about the work.
 
-The thesis is **in its defense process and is not approved yet**. The figures may change.
+The thesis was **defended and approved on 25 November 2026**. The site still shows the earlier notice, "in its defense process".
 
 ## Words you will find
 

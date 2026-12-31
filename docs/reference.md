@@ -13,7 +13,7 @@ For the examining committee, for people who want to understand the work without 
 
 ## Status
 
-**In the defense process. The thesis is not approved yet.** The guide follows the October 2026 version of the document. The figures may change after the defense, and this platform does not decide academic conclusions. The status is kept in `public/datos/academico.json`.
+**Defended and approved on 2026-11-25.** The guide follows the October 2026 version of the document, and this platform does not decide academic conclusions. The notice of the site is kept in `public/datos/academico.json` and still shows the earlier status.
 
 The figures and drawings of the robot come from the thesis and are cited with their section, table or figure. The interactives carry the label **Datos de la tesis** (data of the thesis) when they show measurements, and **Interactivo** or **Ilustrativo** (illustrative) when they use sample data.
 
@@ -72,7 +72,7 @@ npm test
 
 ## How to cite
 
-Valderas Neculqueo, S. (2026). *Navegación y exploración autónoma de interiores utilizando un robot móvil de tracción diferencial* [Degree thesis in its defense process, October 2026 version]. Universidad Tecnológica Metropolitana.
+Valderas Neculqueo, S. (2026). *Navegación y exploración autónoma de interiores utilizando un robot móvil de tracción diferencial* [Degree thesis, October 2026 version]. Universidad Tecnológica Metropolitana.
 
 The BibTeX format is in `recursos.html#citar`.
 

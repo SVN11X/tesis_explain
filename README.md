@@ -18,7 +18,7 @@ Quieres saber cómo un robot se orienta en un lugar que no conoce. La tesis lo e
 2. **🕹️ Prueba.** Mueve los controles y mira qué cambia.
 3. **❓ Practica.** Responde las preguntas difíciles sobre el trabajo.
 
-La tesis está **en proceso de defensa y aún no está aprobada**. Las cifras pueden cambiar.
+La tesis fue **defendida y aprobada el 25 de noviembre de 2026**. El sitio todavía muestra el aviso anterior, "en proceso de defensa".
 
 ## Palabras que vas a encontrar
 
