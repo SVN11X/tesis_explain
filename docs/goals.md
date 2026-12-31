@@ -40,7 +40,7 @@ An open guide to the thesis "Navegación y exploración autónoma de interiores 
 ## Constraints
 
 - Free plans only: no paid services and no keys in the site. GitHub Pages and the Cloudflare free plan.
-- Academic notice: the site says where the thesis stands (in its defense process on 2026-11-19) and does not anticipate the committee's conclusions.
+- Academic notice: the site says where the thesis stands (defended and approved on 2026-11-25).
 - No visitor data: answers, audio and personal data are not stored, and there are no user accounts.
 - Public URLs do not change: page file names and paths stay the same. The site is published with a GitHub Actions Pages workflow (owner decision of 2026-11-19).
 - The site and its documentation are in Spanish. The standard's own files (this file, `DESIGN.md`, `AGENTS.md`, `.standard.yml`) are in English.

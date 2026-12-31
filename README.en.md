@@ -6,7 +6,7 @@ An open guide to understand a thesis about a robot that goes through a place by 
 
 **[Open the guide](https://svn11x.github.io/tesis_explain/)**, written in Spanish.
 
-![The front page of the guide, in Spanish, with its title, the notice that the thesis is still in its defense process and the robot in three dimensions.](docs/images/capture-home.en.svg)
+![The front page of the guide, in Spanish, with its title, the notice that the thesis was defended and approved and the robot in three dimensions.](docs/images/capture-home.en.svg)
 
 ## The idea in one minute
 
@@ -18,7 +18,7 @@ You want to know how a robot finds its way in a place it does not know. The thes
 2. **🕹️ Try.** Move the controls and see what changes.
 3. **❓ Practice.** Answer the hard questions about the work.
 
-The thesis was **defended and approved on 25 November 2026**. The site still shows the earlier notice, "in its defense process".
+The thesis was **defended and approved on 25 November 2026**.
 
 ## Words you will find
 
