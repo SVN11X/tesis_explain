@@ -1,0 +1,34 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../tesis_explain/docs/images
+
+diagrams:
+  capture-home:
+    format: capture
+    file: home
+    date: 2026-12-30
+    title: {es: "¿Cómo se ve la guía?", en: "What does the guide look like?"}
+    alt:
+      es: "La portada de la guía con el título El mundo no viene con un mapa, el aviso de tesis en proceso de defensa y el robot en tres dimensiones."
+      en: "The front page of the guide, in Spanish, with its title, the notice that the thesis is still in its defense process and the robot in three dimensions."
+
+  learn:
+    format: steps
+    title: {es: "¿Cómo se usa la guía?", en: "How do you use the guide?"}
+    alt:
+      es: "Lees un tema corto, lo pruebas moviendo los controles y respondes preguntas difíciles."
+      en: "You read a short topic, try it by moving the controls and answer hard questions."
+    cards:
+      - {role: person, icon: document, es: ["Lee", "un tema corto"], en: ["Read", "a short topic"]}
+      - {role: person, icon: trial, es: ["Prueba", "mueve los controles"], en: ["Try", "move the controls"]}
+      - {role: person, icon: question, es: ["Practica", "preguntas difíciles"], en: ["Practice", "hard questions"]}
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo llega la guía a ti?", en: "How does the guide reach you?"}
+    alt:
+      es: "Las páginas y los datos se arman, GitHub los publica y tu navegador los muestra."
+      en: "The pages and data are assembled, GitHub publishes them and your browser shows them."
+    cards:
+      - {role: work, icon: code, es: ["Se arma", "páginas y datos"], en: ["Assembled", "pages and data"]}
+      - {brand: github, es: ["GitHub", "publica el sitio"], en: ["GitHub", "publishes the site"]}
+      - {role: ok, icon: web, es: ["Tu navegador", "hace el resto"], en: ["Your browser", "does the rest"]}

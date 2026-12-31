@@ -1,6 +1,6 @@
 # Identity of this repository for the standard.
 # After editing, run: python .standards/scripts/standard.py agents .
-standard: SVN11X/standards@v1.31.0
+standard: SVN11X/standards@v1.32.1
 owner: SVN11X
 name: tesis_explain
 profile: web
@@ -8,8 +8,7 @@ setup: done
 license: MIT
 content_language: es
 github:
-  description: Guía abierta e interactiva de una tesis sobre un robot móvil que explora interiores y dibuja su plano con ROS
-    2.
+  description: "Guía abierta e interactiva de una tesis sobre un robot que recorre solo interiores y dibuja su plano."
   homepage: https://svn11x.github.io/tesis_explain/
   topics:
   - web
