@@ -24,5 +24,11 @@
     "@types/three": "^0.183.1",
     "svelte-check": "^4.3.3",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
+    "semver": "^7.8.6"
   }
 }
